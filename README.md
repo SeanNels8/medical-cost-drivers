@@ -3,7 +3,7 @@
 ## Project Overview
 This project delivers an advanced Exploratory Data Analysis (EDA) on healthcare demographics and insurance costs, focusing heavily on feature correlation, risk-driver classification, and statistical data binning. 
 
-The analysis investigates non-linear relationships between health attributes—such as clinical Body Mass Index (BMI) categories and smoking status—to determine what triggers the most significant spikes in annual medical billing.
+The analysis investigates non-linear relationships between health attributes such as clinical Body Mass Index (BMI) categories and smoking status to determine what triggers the most significant spikes in annual medical billing.
 
 ## Core Dataset
 The analysis utilizes the `insurance.csv` dataset (1,338 historical patient records) featuring:
